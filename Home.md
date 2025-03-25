@@ -13,6 +13,6 @@
     <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/%F0%9F%8C%A0%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85"> ⚽트러블 슈팅 </a></li>
     <li><a href=""> 👍잘한 점 </a></li>
     <li><a href=""> 👨‍👩‍👧‍👦공통 관심 사항 </a></li>
-    <li><a href=""> 📊설계대비 구현율 </a></li>
+    <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/%F0%9F%8C%90%EC%97%94%EB%93%9C%ED%8F%AC%EC%9D%B8%ED%8A%B8"> 🌐엔드포인트 </a></li>
     <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/%F0%9F%94%A7%EA%B8%B0%EB%8A%A5-%EC%A0%95%EB%A6%AC"> 🔧기능 정리 </a></li>
   </ol>

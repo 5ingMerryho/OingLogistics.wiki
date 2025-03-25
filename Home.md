@@ -1,6 +1,6 @@
 <h1> 📂 프로젝트 설계 </h1>
   <ol>
-    <li><a href=""> 테이블 명세서 </a></li>
+    <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/%F0%9F%93%95%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C"> 테이블 명세서 </a></li>
     <li><a href=""> ERD </a></li>
     <li><a href=""> API 설계서 </a></li>
     <li><a href=""> 인프라 설계서 </a></li>

@@ -15,4 +15,5 @@
     <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/"> 👍잘한 점 </a></li>
     <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/"> 👨‍👩‍👧‍👦공통 관심 사항 </a></li>
     <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/"> 📊설계대비 구현율 </a></li>
+    <li><a href="https://github.com/5ingMaryho/OingLogistics/wiki/%F0%9F%94%A7%EA%B8%B0%EB%8A%A5-%EC%A0%95%EB%A6%AC"> 🔧기능 정리 </a></li>
   </ol>
